@@ -17,8 +17,12 @@ Finally test the accuracy of our model with the images in test folder,
 **Input: Training Data: 75% Testing Data: 25%**
 ![InputandOutput](https://github.com/saria85/BigDataAnalytics/blob/master/lab4/doc/input-test-training.png)
 
+**model:******
+![model](https://github.com/saria85/BigDataAnalytics/blob/master/lab4/doc/output.png)
+
+
 **Accuracy and Confusion Matrix:**
-![Accuracy](https://github.com/saria85/BigDataAnalytics/blob/master/lab4/doc/confusion%20matrix%20and%20accuracy)
+[Accuracy](https://github.com/saria85/BigDataAnalytics/blob/master/lab4/doc/confusion%20matrix%20and%20accuracy)
 
 
 
