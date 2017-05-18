@@ -13,6 +13,7 @@ In this case I called the table tblNumber, and column we are seeking is name.
 **create Github Account**
 https://github.com/saria85/BigDataAnalytics
 
+this project has one branch, master
 **Issues**
 
 [issues](https://github.com/saria85/BigDataAnalytics/issues)
