@@ -21,6 +21,7 @@ Finally test the accuracy of our model with the images in test folder,
 
 
 **model:******
+
 ![model](https://github.com/saria85/BigDataAnalytics/blob/master/lab4/doc/output.png)
 
 
