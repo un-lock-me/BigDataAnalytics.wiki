@@ -8,6 +8,9 @@ Finally add the result of two functions.
 **source code:**
 [source code](https://github.com/saria85/BigDataAnalytics/blob/master/Lab2/TakeEspecialNamesInFile/main.py)
 
+**Graph**
+[graph](https://github.com/saria85/BigDataAnalytics/blob/master/Lab2/doc/mapReduce%20for%20Project.pdf)
+
 **input**
 [input](https://github.com/saria85/BigDataAnalytics/blob/master/Lab2/TakeEspecialNamesInFile/sample.txt)
 
