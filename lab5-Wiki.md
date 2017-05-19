@@ -40,6 +40,13 @@ dataset is the same as before previous lab assignment, It contains 10 categories
 
 ![TR](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/TraiingResult.png)
 
+# Web UI
+
+![image](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/Screenshot%20from%202017-05-19%2013_14_28.png)
+
+
+![image2](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/Screenshot%20from%202017-05-19%2013_15_02.png)
+
 
 
 
