@@ -4,7 +4,8 @@ In this Assignment my dataset contains music instrument which I have uploaded so
 
 ![vioo](https://github.com/saria85/BigDataAnalytics/blob/master/Lab11/Doc/2.jpg)
 
-**result**
+**Classification output**
+
 ![image](https://github.com/saria85/BigDataAnalytics/blob/master/Lab11/Doc/Screenshot%20from%202017-05-17%2012-17-40.png)
 
 
