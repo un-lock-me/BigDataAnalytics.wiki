@@ -19,11 +19,10 @@ dataset is the same as before previous lab assignment, It contains 10 categories
 [model](https://github.com/saria85/BigDataAnalytics/tree/master/lab5/image_classification/data/model)
 
 **Accuracy**
-![confusionmatrix](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/ConfusionMatrice)
 
-**Client Application via Spark**
-**sourceCode** 
-[Index](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/ImageClassification_newHttp/UI/index.html)
+![AccMat](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/randomforest.png)
+
+(https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/randomforest.png)blob/master/lab5/ImageClassification_newHttp/UI/index.html)
 
 **Google Conversation**
 ![entities](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/Entities.png)
@@ -35,8 +34,6 @@ dataset is the same as before previous lab assignment, It contains 10 categories
 ![NI](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/NameOfIntents.png)
 
 ![FRO](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/SecondQ-PromptEnotherQuestion.png)
-
-![TR](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/TraiingResult.png)
 
 ![TR](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/TraiingResult.png)
 
