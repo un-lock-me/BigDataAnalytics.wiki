@@ -5,4 +5,49 @@ the database I used for ImageClassification_newHttp contains: watch, Flower and 
 About 50 pictures of each of these categories for training the program. and then five another one to be used in html file to be predicted.
 
 
-The clarifai , and one image classification should'nt be here, it being added when I remove them.
+**Dataset**
+dataset is the same as before previous lab assignment, It contains 10 categories and each category includes 5 pictures
+
+**sourceCode**
+
+[image classification](https://github.com/saria85/BigDataAnalytics/tree/master/lab5/image_classification)
+
+**Input: Training Data: 70% Testing Data: 30%**
+[input](https://github.com/saria85/BigDataAnalytics/tree/master/lab5/image_classification/data/train)
+
+**output model:**
+[model](https://github.com/saria85/BigDataAnalytics/tree/master/lab5/image_classification/data/model)
+
+**Accuracy**
+![confusionmatrix](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/ConfusionMatrice)
+
+**Client Application via Spark**
+**sourceCode** 
+[Index](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/ImageClassification_newHttp/UI/index.html)
+
+**Google Conversation**
+![entities](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/Entities.png)
+
+![FQ](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/FirstQuestion.png)
+
+![S](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/anotherQuestion.png)
+
+![NI](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/NameOfIntents.png)
+
+![FRO](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/SecondQ-PromptEnotherQuestion.png)
+
+![TR](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/TraiingResult.png)
+
+![TR](https://github.com/saria85/BigDataAnalytics/blob/master/lab5/doc/TraiingResult.png)
+
+
+
+
+
+
+
+
+
+
+
+
