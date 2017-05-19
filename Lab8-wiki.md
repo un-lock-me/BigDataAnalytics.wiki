@@ -27,7 +27,7 @@
 # Task 2 card Board: 360 video viewer
 **sourceCode**
 
- [sc](https://github.com/saria85/BigDataAnalytics/tree/master/Lab8/src/task2/calcalutor-cardboard)
+ [sourceCode](https://github.com/saria85/BigDataAnalytics/tree/master/Lab8/src/task2/calcalutor-cardboard)
 
 -This is an cardboard application that gives some input and then predict the price of house
 
