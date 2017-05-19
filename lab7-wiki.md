@@ -2,7 +2,7 @@
 
 **sourceCode:**
 
-[tf](https://github.com/saria85/BigDataAnalytics/blob/master/lab7/TensorflowLinearRegression/main.py)
+[tensorflowCode](https://github.com/saria85/BigDataAnalytics/blob/master/lab7/TensorflowLinearRegression/main.py)
 
 **Predicted Result**
 
