@@ -15,9 +15,10 @@ the reason for detecting one mainframe is that the clip was so short.
 
 **2. K-Means clustering:**
 
-**Source code: Sourcecode**
+**Source code:**
+ Sourcecode
 
-**Input: Number of Clusters: 2 Number of Iterations: 20**
+**Input:**
 
 ![input](https://github.com/saria85/BigDataAnalytics/blob/master/lab3/doc/kmens.png)
 
@@ -38,6 +39,14 @@ the reason for detecting one mainframe is that the clip was so short.
 [output](https://github.com/saria85/BigDataAnalytics/blob/master/lab3/Clarifai/OutPut)
 
 **Annotation output**
+
+**MainFrame**
+
+![mainframe](https://github.com/saria85/BigDataAnalytics/blob/master/lab3/Clarifai/output/mainframes/0_1.0.jpg)
+
+**frames**
+
+[frames](https://github.com/saria85/BigDataAnalytics/tree/master/lab3/Clarifai/output/frames)
 
 ![immageAnnotation](https://github.com/saria85/BigDataAnalytics/blob/master/lab3/Clarifai/Screenshot%20from%202017-05-18%2010:55:27.png)
 
