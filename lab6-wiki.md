@@ -4,17 +4,16 @@ the video contains kangro and a cat, then in fuzzy image classification detects 
 
 **SourceCode for Feature extraction:** 
 
-[fe](https://github.com/saria85/BigDataAnalytics/tree/master/lab6/FuzzyImageClassification/FeatureExtraction)
+[featureExtraction](https://github.com/saria85/BigDataAnalytics/tree/master/lab6/FuzzyImageClassification/FeatureExtraction)
 
 **SourceCode for ImageClassification**
 
 [https://github.com/saria85/BigDataAnalytics/tree/master/lab6/FuzzyImageClassification/ImageClassification](IC)
 
 # Input
-![input](https://github.com/saria85/BigDataAnalytics/blob/master/lab6/doc/Screenshot%20from%202017-05-18%2011:45:26.png)
+![Image1](https://github.com/saria85/BigDataAnalytics/blob/master/lab6/FuzzyImageClassification/FeatureExtraction/data/1.jpg)
 
-# Output:
-![output](https://github.com/saria85/BigDataAnalytics/blob/master/lab6/doc/Screenshot%20from%202017-05-18%2011:46:10.png)
+![image2](https://github.com/saria85/BigDataAnalytics/blob/master/lab6/FuzzyImageClassification/FeatureExtraction/data/2.jpg)
 
 **Train Data**
 ![train](https://github.com/saria85/BigDataAnalytics/blob/master/lab6/doc/train.png)
