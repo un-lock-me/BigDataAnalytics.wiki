@@ -1,6 +1,6 @@
 # fuzzy image classification:
-firstly it extracts some features of the video that I have provided using feature extraction method. 
-the video contains kangro and a cat, then in fuzzy image classification detects the pictures given for the test.
+
+In this assignment I chose dataset which contains Kangaro, cat.
 
 **SourceCode for Feature extraction:** 
 
@@ -10,7 +10,7 @@ the video contains kangro and a cat, then in fuzzy image classification detects 
 
 [https://github.com/saria85/BigDataAnalytics/tree/master/lab6/FuzzyImageClassification/ImageClassification](IC)
 
-# Input
+# example Input Image
 ![Image1](https://github.com/saria85/BigDataAnalytics/blob/master/lab6/FuzzyImageClassification/FeatureExtraction/data/1.jpg)
 
 ![image2](https://github.com/saria85/BigDataAnalytics/blob/master/lab6/FuzzyImageClassification/FeatureExtraction/data/2.jpg)
